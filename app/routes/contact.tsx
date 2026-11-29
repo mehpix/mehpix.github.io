@@ -44,7 +44,7 @@ export default function Contact() {
               rel="noopener noreferrer"
               className="text-accent hover:text-accent-strong"
             >
-              github.com/mehpix
+              github.com/nxs-studio
             </a>
           </InfoCard>
           <InfoCard icon={<ClockIcon />} title={s.info.time}>

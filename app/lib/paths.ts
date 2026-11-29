@@ -17,7 +17,7 @@ export const PAGES = {
 export type PageKey = keyof typeof PAGES;
 
 /** Sitenin yayın adresi (paylaşım önizlemeleri ve dil alternatifleri için). */
-export const SITE_URL = "https://mehpix.github.io";
+export const SITE_URL = "https://nxs-studio.github.io";
 
 /** Bir sayfanın verilen dildeki adresini döndürür. */
 export function pathFor(page: PageKey, lang: Lang): string {

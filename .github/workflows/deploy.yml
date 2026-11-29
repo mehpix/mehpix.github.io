@@ -1,6 +1,6 @@
 # Siteyi derler ve GitHub Pages'e yayınlar.
 # - Pull Request'lerde: yalnızca kontrol (lint + tip kontrolü + derleme), yayın yok
-# - main'e merge edilince: kontrol + https://mehpix.github.io adresine yayın
+# - main'e merge edilince: kontrol + https://nxs-studio.github.io adresine yayın
 name: Build & Deploy
 
 on:

@@ -8,5 +8,5 @@ export const LINKS = {
   microcore: "https://microcore.lovable.app/",
   mehbur07: "https://mehbur07.github.io/",
   lopix: "https://lopixsite.github.io/",
-  github: "https://github.com/mehpix",
+  github: "https://github.com/nxs-studio",
 } as const;
