@@ -1,8 +1,8 @@
-# MehPiX Sitesi — Yol Haritası
+# NeXuS Sitesi — Yol Haritası
 
 Amaç: [mehpix.lovable.app](https://mehpix.lovable.app/) sitesini, düzen ve bileşenler için
 [microcore.lovable.app](https://microcore.lovable.app/) sitesini referans alarak yeniden yapmak.
-Kimlik (neon tema, logo, metinler) MehPiX'e ait kalır; sahte yorum veya şişirilmiş rakam kullanılmaz.
+Kimlik (neon tema, logo, metinler) NeXuS'a (eski adıyla MehPiX) ait kalır; sahte yorum veya şişirilmiş rakam kullanılmaz.
 
 - **Yayın adresi:** https://mehpix.github.io (GitHub `mehpix` organization'ı, `mehpix.github.io` reposu)
 - **Teknoloji:** React + Vite + TypeScript + Tailwind CSS, paket yöneticisi pnpm
@@ -29,7 +29,7 @@ Her faz kendi branch'inde yapılır ve Pull Request ile `main`'e girer.
 
 | İçerik | Kaynak | Not |
 |---|---|---|
-| MPX logosu | `public/images/mpx-logo.webp` | Yeni logo (camgöbeği zemin, 1024×1024). Ana sayfa; favicon, telefon ikonu ve paylaşım görseli de bundan üretildi |
+| NeXuS logosu | `public/images/nexus-logo.webp` | Camgöbeği zemin, 1024×1024. Ana sayfa; favicon, telefon ikonu ve paylaşım görseli de bundan üretildi. Site adresi ve GitHub hesabı hâlâ `mehpix` adını taşıyor |
 | PyAI logosu | `public/images/pyai-logo.webp` | Projeler: PyAI |
 | Mehbur07 logosu | `public/images/mehbur-logo.webp` | Kişisel siteler: mehbur07.github.io |
 | LopiX logosu | `public/images/lopix-logo.webp` | Kişisel siteler: lopixsite.github.io |

@@ -1,5 +1,23 @@
 # İlerleme Notları
 
+### [2026-11-29 - Mehbur07]
+- **Yapılanlar & Kararlar:**
+  - PR #13 ile MPX logosu (camgöbeği) yayına çıkmıştı; ardından kullanıcı stüdyonun adının **NeXuS** olduğunu ve yeni NXS logosunu bildirdi
+  - `feature/rebrand-nexus`: TR/EN tüm metinler, sekme başlıkları, og:site_name, JSON-LD (`name: NeXuS`, `alternateName: MehPiX`), footer telifi, iletişim formu gönderen adı, tasarım sayfası ve menüdeki Wordmark (NXS / NeXuS) güncellendi
+  - Kullanıcı isteğiyle ana sayfa başlığı "MehPiX artık NeXuS." (EN: "MehPiX is now NeXuS."); yol haritasındaki kuruluş maddesi tarihsel olarak "MehPiX kuruldu" kaldı, yanına "Kasım 2026 — Yeni isim: NeXuS" maddesi eklendi; SSS cevabına "eski adıyla MehPiX" notu
+  - Logo dosyası `mpx-logo.webp` → `nexus-logo.webp` (git mv); favicon/telefon ikonu NXS işaretinden, og-image tam logodan yeniden üretildi; `ICON_VERSION` 4, og `?v=3`
+  - Bilinçli olarak değişmeyenler: site adresi `mehpix.github.io`, GitHub org/repo bağlantıları (`github.com/mehpix/...`), e-posta, `package.json` adı, tema localStorage anahtarı `mpx-theme`
+  - `nexus` GitHub kullanıcı adı dolu; `nexus-yazilim` ve `nxs-studio` 2026-11-29'da boştu
+- **Son Commit:** 58545fe Merge pull request #13 from mehpix/feature/new-mehpix-logo
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** Kullanıcı yeni adresi seçsin (org adını değiştirmek mi, özel alan adı mı); seçime göre org/repo yeniden adlandırma + `SITE_URL`, robots.txt, indirme bağlantıları ve README adresleri güncellenmeli
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Org adı değişirse eski `mehpix.github.io` adresi yönlenmez (GitHub Pages için yönlendirme yok); repo bağlantıları yönlenir
+  - Quiz/PyAI repolarındaki README/LICENSE metinlerinde hâlâ MehPiX adı olabilir
+  - PyAI kodu ileride yayınlanırsa Hakkımızda metni "Projelerimiz açık kaynaklıdır" olarak güncellenebilir
+  - Dependabot: minimatch (orta) — yalnızca ESLint geliştirme aracında
+  - `.vscode/settings.json` takip edilmiyor (kullanıcının editör ayarı)
+
 ### [2026-11-25 - Mehbur07]
 - **Yapılanlar & Kararlar:**
   - PR #12 ile LopiX kartı yayına çıktı (canlıda doğrulandı)
