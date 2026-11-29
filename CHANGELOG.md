@@ -27,3 +27,4 @@ sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 - Ana sayfadaki "Kişisel siteler" bölümüne ve footer'a LopiX'in sitesi (lopixsite.github.io) logosuyla eklendi.
 - MehPiX'in yeni logosu (camgöbeği zemin üzerinde siyah MPX) ana sayfaya, sekme ikonuna, telefon ikonuna ve link paylaşım görseline geldi.
 - Stüdyonun adı MehPiX'ten NeXuS'a değişti: tüm sayfa metinleri, menüdeki yazı logosu (NXS), sekme başlıkları ve NeXuS logosu güncellendi; ana sayfa başlığı "MehPiX artık NeXuS." oldu, yol haritasına ve SSS'ye eski ad notu eklendi.
+- Site yeni adresine taşındı: https://nxs-studio.github.io (GitHub hesabı `nxs-studio`). Site adresi, GitHub bağlantıları, PyAI/Quiz indirme bağlantıları ve site haritası güncellendi.

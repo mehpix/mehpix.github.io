@@ -2,6 +2,22 @@
 
 ### [2026-11-29 - Mehbur07]
 - **Yapılanlar & Kararlar:**
+  - PR #14 (NeXuS adı ve logosu) yayına çıktı
+  - Kullanıcı GitHub organization adını `mehpix` → `nxs-studio` yaptı (tarayıcıdan)
+  - Site reposu `gh repo rename` ile `mehpix.github.io` → `nxs-studio.github.io`; Pages adresi https://nxs-studio.github.io/, "Protect default branch" ruleset'i aktif kaldı
+  - `chore/move-to-nxs-studio`: `SITE_URL`, robots.txt, `LINKS.github`, PyAI/Quiz repo ve indirme bağlantıları, iletişim sayfası, SSS/Hakkımızda metinleri, deploy.yml yorumu, README ve ROADMAP adresleri `nxs-studio` oldu
+  - Bilinçli olarak değişmeyenler: `package.json` adı (`mehpix-site`), tema anahtarı `mpx-theme`, yerel klasör adı `mpx-site`, arama anahtar kelimelerindeki "mehpix"
+- **Son Commit:** 8124779 Merge pull request #14 from mehpix/feature/rebrand-nexus
+- **Aktif Branch:** main
+- **Sıradaki İlk İş (Next Action):** Kullanıcı onay verirse yerel `origin` adresini https://github.com/nxs-studio/nxs-studio.github.io.git yap (şu an eski adres GitHub yönlendirmesiyle çalışıyor)
+- **Bilinen Sorunlar / Dikkat Edilmesi Gerekenler:**
+  - Eski https://mehpix.github.io adresi artık çalışmıyor (GitHub Pages yönlendirme yapmaz); `mehpix` adı boşta, başkası alabilir
+  - PyAI/Quiz repolarının README/LICENSE metinlerinde hâlâ MehPiX adı ve eski adresler olabilir
+  - Dependabot: minimatch (orta) — yalnızca ESLint geliştirme aracında
+  - `.vscode/settings.json` takip edilmiyor (kullanıcının editör ayarı)
+
+### [2026-11-29 - Mehbur07]
+- **Yapılanlar & Kararlar:**
   - PR #13 ile MPX logosu (camgöbeği) yayına çıkmıştı; ardından kullanıcı stüdyonun adının **NeXuS** olduğunu ve yeni NXS logosunu bildirdi
   - `feature/rebrand-nexus`: TR/EN tüm metinler, sekme başlıkları, og:site_name, JSON-LD (`name: NeXuS`, `alternateName: MehPiX`), footer telifi, iletişim formu gönderen adı, tasarım sayfası ve menüdeki Wordmark (NXS / NeXuS) güncellendi
   - Kullanıcı isteğiyle ana sayfa başlığı "MehPiX artık NeXuS." (EN: "MehPiX is now NeXuS."); yol haritasındaki kuruluş maddesi tarihsel olarak "MehPiX kuruldu" kaldı, yanına "Kasım 2026 — Yeni isim: NeXuS" maddesi eklendi; SSS cevabına "eski adıyla MehPiX" notu
