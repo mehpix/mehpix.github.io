@@ -273,7 +273,7 @@ export const tr = {
           },
           {
             q: "Quiz'in kodunu değiştirebilir miyim?",
-            a: "Evet. Quiz MIT lisansıyla paylaşılıyor: kodu kullanabilir, değiştirebilir ve paylaşabilirsiniz; lisans metnini korumanız yeterli. Kaynak kod GitHub'daki mehpix/Quiz reposunda.",
+            a: "Evet. Quiz MIT lisansıyla paylaşılıyor: kodu kullanabilir, değiştirebilir ve paylaşabilirsiniz; lisans metnini korumanız yeterli. Kaynak kod GitHub'daki nxs-studio/Quiz reposunda.",
           },
         ],
       },
@@ -483,7 +483,7 @@ export const tr = {
           "NeXuS, 24 Mayıs 2026'da kuruldu. O günden beri tek bir hedef için kod yazıyoruz: insanların işine yarayan, dünyayı değiştirebilecek yazılımlar üretmek.",
           "İlk projemiz PyAI oldu: kurulum gerektirmeyen, sohbetlerinizi kendi bilgisayarınızda saklayan bir sohbet botu. Ardından yazılımı donanımla buluşturduk ve Arduino ile çalışan, LCD ekranlı bir matematik yarışması olan Quiz'i geliştirdik.",
           "Her projede yeni bir şey öğreniyor, öğrendiklerimizi de paylaşıyoruz.",
-          "Paylaşmayı önemsiyoruz: Quiz açık kaynaklıdır; kodu MIT lisansıyla GitHub'da herkese açık. PyAI ise ücretsiz olarak indirilebilir. Tüm projelerimizi GitHub hesabımızdan (github.com/mehpix) takip edebilirsiniz.",
+          "Paylaşmayı önemsiyoruz: Quiz açık kaynaklıdır; kodu MIT lisansıyla GitHub'da herkese açık. PyAI ise ücretsiz olarak indirilebilir. Tüm projelerimizi GitHub hesabımızdan (github.com/nxs-studio) takip edebilirsiniz.",
         ],
       },
       facts: [

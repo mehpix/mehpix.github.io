@@ -4,7 +4,7 @@ Amaç: [mehpix.lovable.app](https://mehpix.lovable.app/) sitesini, düzen ve bil
 [microcore.lovable.app](https://microcore.lovable.app/) sitesini referans alarak yeniden yapmak.
 Kimlik (neon tema, logo, metinler) NeXuS'a (eski adıyla MehPiX) ait kalır; sahte yorum veya şişirilmiş rakam kullanılmaz.
 
-- **Yayın adresi:** https://mehpix.github.io (GitHub `mehpix` organization'ı, `mehpix.github.io` reposu)
+- **Yayın adresi:** https://nxs-studio.github.io (GitHub `nxs-studio` organization'ı, `nxs-studio.github.io` reposu; eski adı `mehpix/mehpix.github.io`)
 - **Teknoloji:** React + Vite + TypeScript + Tailwind CSS, paket yöneticisi pnpm
 - **Yayın:** GitHub Pages + GitHub Actions; her sayfa prerender ile hazır HTML olarak üretilir
 - **Dil:** Türkçe (varsayılan) ve İngilizce (`/en/...`)
@@ -29,19 +29,19 @@ Her faz kendi branch'inde yapılır ve Pull Request ile `main`'e girer.
 
 | İçerik | Kaynak | Not |
 |---|---|---|
-| NeXuS logosu | `public/images/nexus-logo.webp` | Camgöbeği zemin, 1024×1024. Ana sayfa; favicon, telefon ikonu ve paylaşım görseli de bundan üretildi. Site adresi ve GitHub hesabı hâlâ `mehpix` adını taşıyor |
+| NeXuS logosu | `public/images/nexus-logo.webp` | Camgöbeği zemin, 1024×1024. Ana sayfa; favicon, telefon ikonu ve paylaşım görseli de bundan üretildi. |
 | PyAI logosu | `public/images/pyai-logo.webp` | Projeler: PyAI |
 | Mehbur07 logosu | `public/images/mehbur-logo.webp` | Kişisel siteler: mehbur07.github.io |
 | LopiX logosu | `public/images/lopix-logo.webp` | Kişisel siteler: lopixsite.github.io |
 | MicroCore logosu | `public/images/microcore-logo.png` | Düşük çözünürlük (~165 px); büyüğü gelirse değişecek |
 | Quiz logosu | `public/images/quiz-logo.webp` | Projeler: Quiz (Arduino) |
 | Quiz bağlantı tablosu | `public/images/quiz-baglanti-tablosu.png` | Sitede HTML tablo olarak da gösterilecek |
-| PyAI.exe | `projelerim/Py/PyAI/PyAI.exe` (~9 MB) | [mehpix/PyAI](https://github.com/mehpix/PyAI) Releases v1.0.0; imzasız, SmartScreen notu sitede ve README'de |
-| Quiz.ino | `projelerim/C++/Quiz.ino` | [mehpix/Quiz](https://github.com/mehpix/Quiz) (MIT); Releases v1.0.0'da `Quiz.zip` |
+| PyAI.exe | `projelerim/Py/PyAI/PyAI.exe` (~9 MB) | [nxs-studio/PyAI](https://github.com/nxs-studio/PyAI) Releases v1.0.0; imzasız, SmartScreen notu sitede ve README'de |
+| Quiz.ino | `projelerim/C++/Quiz.ino` | [nxs-studio/Quiz](https://github.com/nxs-studio/Quiz) (MIT); Releases v1.0.0'da `Quiz.zip` |
 
 ## Açık kararlar
 
 - ✅ İletişim formu: `WEB3FORMS_KEY` GitHub secret'ı eklendi; form doğrudan e-posta gönderiyor.
-- ✅ İndirmeler ayrı repolarda (`mehpix/PyAI`, `mehpix/Quiz`); Quiz MIT lisanslı, PyAI tüm hakları saklı.
+- ✅ İndirmeler ayrı repolarda (`nxs-studio/PyAI`, `nxs-studio/Quiz`); Quiz MIT lisanslı, PyAI tüm hakları saklı.
 - ✅ `Quiz.ino` yazım hatası (`soruaktif` → `soruAktif`) ve kullanılmayan include'lar hem orijinalde hem repoda düzeltildi. Arduino derleyicisi bilgisayarda kurulu olmadığı için derleme kontrolü yapılamadı.
 - ✅ Bağlantı tablosundaki "Dijital Pin 11 (mz_ak)" `Quiz.ino` ile doğrulandı (`#define mz_ak 11`, müzik açma/kapama).
