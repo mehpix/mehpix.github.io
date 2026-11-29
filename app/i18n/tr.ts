@@ -2,16 +2,16 @@
 // TypeScript, İngilizce sözlükte eksik anahtar kalırsa hata verir.
 export const tr = {
   meta: {
-    title: "MehPiX — Yazılım Stüdyosu",
+    title: "NeXuS — Yazılım Stüdyosu",
     description:
-      "MehPiX, dünyayı değiştirebilecek yazılımlar geliştiren bir yazılım stüdyosu. PyAI ve Quiz projelerimizi, iş birliklerimizi ve yol haritamızı keşfedin.",
+      "NeXuS, dünyayı değiştirebilecek yazılımlar geliştiren bir yazılım stüdyosu. PyAI ve Quiz projelerimizi, iş birliklerimizi ve yol haritamızı keşfedin.",
   },
   a11y: {
     skip: "İçeriğe geç",
   },
   nav: {
     label: "Ana menü",
-    home: "MehPiX ana sayfa",
+    home: "NeXuS ana sayfa",
     projects: "Projeler",
     about: "Hakkımızda",
     faq: "SSS",
@@ -49,8 +49,8 @@ export const tr = {
     pages: {
       home: {
         title: "Ana sayfa",
-        text: "MehPiX yazılım stüdyosu: projeler, değerler, yol haritası ve iş birlikleri.",
-        keywords: "anasayfa mehpix yol haritası değerler rakamlar iş birlikleri microcore mehbur07 lopix kişisel siteler",
+        text: "NeXuS yazılım stüdyosu: projeler, değerler, yol haritası ve iş birlikleri.",
+        keywords: "anasayfa nexus mehpix yol haritası değerler rakamlar iş birlikleri microcore mehbur07 lopix kişisel siteler",
       },
       projects: {
         title: "Projeler",
@@ -79,7 +79,7 @@ export const tr = {
       },
       faq: {
         title: "Sıkça sorulan sorular",
-        text: "MehPiX, PyAI, Quiz ve indirmeler hakkında sorular.",
+        text: "NeXuS, PyAI, Quiz ve indirmeler hakkında sorular.",
         keywords: "sss soru cevap yardım",
       },
     },
@@ -103,17 +103,17 @@ export const tr = {
   home: {
     hero: {
       eyebrow: "Yazılım · İnovasyon · 2026",
-      title: "MehPiX.",
+      title: "MehPiX artık NeXuS.",
       titleLine: "Geleceği",
       titleAccent: "kodluyoruz.",
       body: "Dünyayı değiştirebilecek yazılımlar üretmek için bir aradayız. Fikirlerden dijital deneyimlere uzanan yolculuğumuzu keşfedin.",
       primary: "Projeleri Keşfet",
       secondary: "Hakkımızda",
       scroll: "Aşağı kaydır",
-      logoAlt: "MehPiX logosu",
+      logoAlt: "NeXuS logosu",
     },
     marquee: {
-      first: ["MEHPIX", "YAZILIM", "İNOVASYON", "ÜRETİM", "PYAI", "QUIZ", "2026"],
+      first: ["NEXUS", "YAZILIM", "İNOVASYON", "ÜRETİM", "PYAI", "QUIZ", "2026"],
       second: ["PYTHON", "C++", "ARDUINO", "YAPAY ZEKÂ", "DONANIM", "GİZLİLİK", "TASARIM", "TÜRKİYE"],
     },
     projects: {
@@ -125,7 +125,7 @@ export const tr = {
       eyebrow: "Neden biz?",
       title: "Değerlerimiz",
       subtitle:
-        "Merhaba, biz MehPiX'iz. 24 Mayıs 2026'dan beri dünyayı değiştirebilecek yazılımlar için kod yazıyoruz. İşimizi şu dört ilkeyle yapıyoruz.",
+        "Merhaba, biz NeXuS'uz. 24 Mayıs 2026'dan beri dünyayı değiştirebilecek yazılımlar için kod yazıyoruz. İşimizi şu dört ilkeyle yapıyoruz.",
       items: [
         {
           title: "Gizlilik",
@@ -180,6 +180,12 @@ export const tr = {
         },
         {
           date: "Kasım 2026",
+          title: "Yeni isim: NeXuS",
+          body: "MehPiX olan adımızı NeXuS olarak değiştirdik; yeni logomuzla yola devam ediyoruz.",
+          status: "done",
+        },
+        {
+          date: "Kasım 2026",
           title: "Yeni web sitesi",
           body: "İki dilli, açık ve koyu temalı, çok sayfalı yeni sitemiz.",
           status: "progress",
@@ -228,8 +234,8 @@ export const tr = {
         title: "Genel",
         items: [
           {
-            q: "MehPiX nedir?",
-            a: "MehPiX, 24 Mayıs 2026'da kurulan bir yazılım stüdyosu. Bilgisayar uygulamalarından Arduino projelerine kadar farklı alanlarda, dünyayı değiştirebilecek yazılımlar üretmeyi hedefliyoruz.",
+            q: "NeXuS nedir?",
+            a: "NeXuS (eski adıyla MehPiX), 24 Mayıs 2026'da kurulan bir yazılım stüdyosu. Bilgisayar uygulamalarından Arduino projelerine kadar farklı alanlarda, dünyayı değiştirebilecek yazılımlar üretmeyi hedefliyoruz.",
           },
           {
             q: "Hangi alanlarda çalışıyorsunuz?",
@@ -298,8 +304,8 @@ export const tr = {
   pages: {
     projects: {
       meta: {
-        title: "Projeler — MehPiX",
-        description: "MehPiX projeleri: Windows için sohbet botu PyAI ve Arduino ile çalışan matematik yarışması Quiz.",
+        title: "Projeler — NeXuS",
+        description: "NeXuS projeleri: Windows için sohbet botu PyAI ve Arduino ile çalışan matematik yarışması Quiz.",
       },
       eyebrow: "Portföyümüz",
       title: "Projelerimiz",
@@ -333,11 +339,11 @@ export const tr = {
     },
     pyai: {
       meta: {
-        title: "PyAI — MehPiX",
+        title: "PyAI — NeXuS",
         description: "PyAI: tek dosyayla açılan, sohbetlerinizi kendi bilgisayarınızda saklayan Windows sohbet botu.",
       },
       intro:
-        "PyAI, MehPiX'in ilk projesi. Kurulum gerektirmeyen bu sohbet botunu tek bir dosyayla açıp hemen konuşmaya başlayabilirsiniz. Sohbetleriniz ve PyAI'ın öğrendikleri programın yanındaki klasörde, yalnızca kendi bilgisayarınızda saklanır.",
+        "PyAI, NeXuS'un ilk projesi. Kurulum gerektirmeyen bu sohbet botunu tek bir dosyayla açıp hemen konuşmaya başlayabilirsiniz. Sohbetleriniz ve PyAI'ın öğrendikleri programın yanındaki klasörde, yalnızca kendi bilgisayarınızda saklanır.",
       features: [
         { title: "Tek dosya", body: "Kurulum yok: PyAI.exe dosyasını çalıştırmanız yeterli." },
         {
@@ -357,7 +363,7 @@ export const tr = {
     },
     quiz: {
       meta: {
-        title: "Quiz (Arduino) — MehPiX",
+        title: "Quiz (Arduino) — NeXuS",
         description: "Quiz: Arduino Uno ile çalışan, LCD ekranlı, butonlu ve sesli matematik yarışması. Parça listesi ve bağlantı tablosu.",
       },
       intro:
@@ -463,18 +469,18 @@ export const tr = {
     },
     about: {
       meta: {
-        title: "Hakkımızda — MehPiX",
-        description: "MehPiX kimdir, neden kod yazar? Hikâyemiz, değerlerimiz ve yol haritamız.",
+        title: "Hakkımızda — NeXuS",
+        description: "NeXuS kimdir, neden kod yazar? Hikâyemiz, değerlerimiz ve yol haritamız.",
       },
       eyebrow: "Hakkımızda",
       title: "Biz kimiz ve neden kod yazıyoruz?",
-      subtitle: "Merhaba, biz MehPiX'iz. Amacımız dünyayı değiştirebilecek yazılımlar yapmak.",
+      subtitle: "Merhaba, biz NeXuS'uz. Amacımız dünyayı değiştirebilecek yazılımlar yapmak.",
       valuesSubtitle: "İşimizi şu dört ilkeyle yapıyoruz.",
       story: {
         eyebrow: "Hikâyemiz",
         title: "Küçük başladık, hedefimiz büyük",
         paragraphs: [
-          "MehPiX, 24 Mayıs 2026'da kuruldu. O günden beri tek bir hedef için kod yazıyoruz: insanların işine yarayan, dünyayı değiştirebilecek yazılımlar üretmek.",
+          "NeXuS, 24 Mayıs 2026'da kuruldu. O günden beri tek bir hedef için kod yazıyoruz: insanların işine yarayan, dünyayı değiştirebilecek yazılımlar üretmek.",
           "İlk projemiz PyAI oldu: kurulum gerektirmeyen, sohbetlerinizi kendi bilgisayarınızda saklayan bir sohbet botu. Ardından yazılımı donanımla buluşturduk ve Arduino ile çalışan, LCD ekranlı bir matematik yarışması olan Quiz'i geliştirdik.",
           "Her projede yeni bir şey öğreniyor, öğrendiklerimizi de paylaşıyoruz.",
           "Paylaşmayı önemsiyoruz: Quiz açık kaynaklıdır; kodu MIT lisansıyla GitHub'da herkese açık. PyAI ise ücretsiz olarak indirilebilir. Tüm projelerimizi GitHub hesabımızdan (github.com/mehpix) takip edebilirsiniz.",
@@ -488,8 +494,8 @@ export const tr = {
     },
     contact: {
       meta: {
-        title: "İletişim — MehPiX",
-        description: "Proje fikirleriniz, iş birliği teklifleriniz ve sorularınız için MehPiX'e yazın.",
+        title: "İletişim — NeXuS",
+        description: "Proje fikirleriniz, iş birliği teklifleriniz ve sorularınız için NeXuS'a yazın.",
       },
       eyebrow: "Birlikte başlayalım",
       title: "İletişim",
@@ -506,7 +512,7 @@ export const tr = {
         error: "Mesaj gönderilemedi. Lütfen tekrar deneyin ya da doğrudan e-posta gönderin.",
         noteService: "Form, mesajınızı Web3Forms hizmeti aracılığıyla e-posta adresimize iletir. Bilgileriniz yalnızca size dönüş yapmak için kullanılır.",
         noteMail: "Gönder'e bastığınızda e-posta uygulamanız, mesajınız hazır şekilde açılır.",
-        mailSubject: "MehPiX sitesinden mesaj",
+        mailSubject: "NeXuS sitesinden mesaj",
       },
       info: {
         email: "E-posta",
@@ -517,12 +523,12 @@ export const tr = {
     },
     faq: {
       meta: {
-        title: "Sıkça Sorulan Sorular — MehPiX",
-        description: "MehPiX, PyAI, Quiz, indirmeler ve iletişim hakkında sık sorulan sorular.",
+        title: "Sıkça Sorulan Sorular — NeXuS",
+        description: "NeXuS, PyAI, Quiz, indirmeler ve iletişim hakkında sık sorulan sorular.",
       },
       eyebrow: "Merak Edilenler",
       title: "Sıkça sorulan sorular",
-      subtitle: "MehPiX ve projelerimiz hakkında merak edilenler.",
+      subtitle: "NeXuS ve projelerimiz hakkında merak edilenler.",
       ask: {
         title: "Sorunuzun cevabı burada yok mu?",
         body: "Bize yazın, size dönüş yapalım.",
@@ -534,7 +540,7 @@ export const tr = {
     pyai: {
       title: "PyAI",
       tag: "Chatbot",
-      body: "MehPiX'in ilk projesi. Tek dosyayla açılan bir sohbet botu; sohbetleriniz ve öğrendikleri yalnızca kendi bilgisayarınızda kalır.",
+      body: "NeXuS'un ilk projesi. Tek dosyayla açılan bir sohbet botu; sohbetleriniz ve öğrendikleri yalnızca kendi bilgisayarınızda kalır.",
     },
     quiz: {
       title: "Quiz",
@@ -544,11 +550,11 @@ export const tr = {
   },
   design: {
     meta: {
-      title: "Tasarım Sistemi — MehPiX",
-      description: "MehPiX sitesinde kullanılan renkler, yazı tipleri ve bileşenler.",
+      title: "Tasarım Sistemi — NeXuS",
+      description: "NeXuS sitesinde kullanılan renkler, yazı tipleri ve bileşenler.",
     },
     eyebrow: "Tasarım Sistemi",
-    title: "MehPiX tasarım dili",
+    title: "NeXuS tasarım dili",
     subtitle:
       "Sitenin tüm sayfalarında kullanılan renkler, yazı tipleri ve bileşenler. Sağ üstteki düğmeyle açık ve koyu tema arasında geçiş yapabilirsiniz.",
     note: "Bu sayfa geliştirme amaçlıdır ve arama motorlarında listelenmez.",

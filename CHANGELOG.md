@@ -26,3 +26,4 @@ sürümler [Semantic Versioning](https://semver.org/lang/tr/) kurallarını izle
 - Sayfaların arka planına neon `</>` ikonlarından oluşan hareketli bir ağ eklendi: ikonlar yavaşça dolaşıyor, birbirine yaklaşanlar ince çizgilerle bağlanıyor.
 - Ana sayfadaki "Kişisel siteler" bölümüne ve footer'a LopiX'in sitesi (lopixsite.github.io) logosuyla eklendi.
 - MehPiX'in yeni logosu (camgöbeği zemin üzerinde siyah MPX) ana sayfaya, sekme ikonuna, telefon ikonuna ve link paylaşım görseline geldi.
+- Stüdyonun adı MehPiX'ten NeXuS'a değişti: tüm sayfa metinleri, menüdeki yazı logosu (NXS), sekme başlıkları ve NeXuS logosu güncellendi; ana sayfa başlığı "MehPiX artık NeXuS." oldu, yol haritasına ve SSS'ye eski ad notu eklendi.

@@ -24,7 +24,9 @@ export function meta({ location }: Route.MetaArgs) {
       "script:ld+json": {
         "@context": "https://schema.org",
         "@type": "Organization",
-        name: "MehPiX",
+        name: "NeXuS",
+        // Eski adla arayanlar da bulabilsin
+        alternateName: "MehPiX",
         url: `${SITE_URL}/`,
         logo: `${SITE_URL}/apple-touch-icon.png`,
         email: CONTACT_EMAIL,

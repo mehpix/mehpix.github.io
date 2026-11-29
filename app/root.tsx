@@ -26,7 +26,7 @@ import { ButtonLink } from "./components/ui/Button";
 // Sekme ikonu (favicon) ve telefon ana ekranı ikonu tüm sayfalarda geçerlidir.
 // "?v=" eki: tarayıcılar ikonları uzun süre ayrı bir önbellekte tutar. İkon
 // değiştiğinde bu sayıyı artırın; tarayıcı yeni adresi görüp ikonu yeniden indirir.
-const ICON_VERSION = 3;
+const ICON_VERSION = 4;
 export const links: Route.LinksFunction = () => [
   { rel: "icon", href: `/favicon.ico?v=${ICON_VERSION}`, sizes: "32x32" },
   { rel: "apple-touch-icon", href: `/apple-touch-icon.png?v=${ICON_VERSION}` },
@@ -69,7 +69,7 @@ export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
 
   return (
     <div id="top" className="flex min-h-dvh flex-col">
-      <title>{`${copy.title} — MehPiX`}</title>
+      <title>{`${copy.title} — NeXuS`}</title>
       <meta name="robots" content="noindex" />
       <Navbar />
       <main id="icerik" className="relative flex flex-1 items-center overflow-hidden">

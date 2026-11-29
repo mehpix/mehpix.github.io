@@ -32,7 +32,7 @@ export function normalize(value: string): string {
     .replace(/[̀-ͯ]/g, "");
 }
 
-/** SSS sorusundan sabit bir sayfa içi id üretir (örn. "sss-mehpix-nedir"). */
+/** SSS sorusundan sabit bir sayfa içi id üretir (örn. "sss-nexus-nedir"). */
 export function faqId(question: string): string {
   const slug = normalize(question)
     .replace(/[^a-z0-9]+/g, "-")

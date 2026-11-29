@@ -79,7 +79,7 @@ export function Footer() {
 
       <Container className="flex flex-col items-start justify-between gap-4 border-t border-line py-6 text-xs text-muted sm:flex-row sm:items-center">
         <p>
-          © 2026 MehPiX. {t.footer.rights}
+          © 2026 NeXuS. {t.footer.rights}
         </p>
         <a href="#top" className="inline-flex items-center gap-1.5 transition-colors hover:text-accent">
           <ArrowUpIcon />

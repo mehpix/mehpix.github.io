@@ -1,6 +1,6 @@
-# MehPiX — Yazılım Stüdyosu Sitesi
+# NeXuS — Yazılım Stüdyosu Sitesi
 
-MehPiX'in resmi web sitesi. Stüdyonun projelerini (PyAI, Quiz), iş birliklerini,
+NeXuS'un (eski adıyla MehPiX) resmi web sitesi. Stüdyonun projelerini (PyAI, Quiz), iş birliklerini,
 ekibin kişisel sitelerini ve iletişim bilgilerini tanıtır.
 
 - **Yayın adresi:** https://mehpix.github.io
@@ -177,4 +177,4 @@ CHANGELOG.md       Sürüm değişiklik geçmişi
 
 ## Lisans
 
-© 2026 MehPiX. Tüm hakları saklıdır.
+© 2026 NeXuS. Tüm hakları saklıdır.
