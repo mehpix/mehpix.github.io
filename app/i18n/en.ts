@@ -3,16 +3,16 @@ import type { Dictionary } from "./index";
 // İngilizce metinler. Anahtarlar tr.ts ile birebir aynı olmak zorundadır.
 export const en: Dictionary = {
   meta: {
-    title: "MehPiX — Software Studio",
+    title: "NeXuS — Software Studio",
     description:
-      "MehPiX is a software studio building software that could change the world. Explore our projects PyAI and Quiz, our partnerships and our roadmap.",
+      "NeXuS is a software studio building software that could change the world. Explore our projects PyAI and Quiz, our partnerships and our roadmap.",
   },
   a11y: {
     skip: "Skip to content",
   },
   nav: {
     label: "Main menu",
-    home: "MehPiX home",
+    home: "NeXuS home",
     projects: "Projects",
     about: "About",
     faq: "FAQ",
@@ -50,8 +50,8 @@ export const en: Dictionary = {
     pages: {
       home: {
         title: "Home",
-        text: "MehPiX software studio: projects, values, roadmap and partnerships.",
-        keywords: "home mehpix roadmap values numbers partnerships microcore mehbur07 lopix personal sites",
+        text: "NeXuS software studio: projects, values, roadmap and partnerships.",
+        keywords: "home nexus mehpix roadmap values numbers partnerships microcore mehbur07 lopix personal sites",
       },
       projects: {
         title: "Projects",
@@ -80,7 +80,7 @@ export const en: Dictionary = {
       },
       faq: {
         title: "Frequently asked questions",
-        text: "Questions about MehPiX, PyAI, Quiz and downloads.",
+        text: "Questions about NeXuS, PyAI, Quiz and downloads.",
         keywords: "faq question answer help",
       },
     },
@@ -104,17 +104,17 @@ export const en: Dictionary = {
   home: {
     hero: {
       eyebrow: "Software · Innovation · 2026",
-      title: "MehPiX.",
+      title: "MehPiX is now NeXuS.",
       titleLine: "Coding the",
       titleAccent: "future.",
       body: "We came together to build software that could change the world. Explore our journey from ideas to digital experiences.",
       primary: "Explore Projects",
       secondary: "About Us",
       scroll: "Scroll down",
-      logoAlt: "MehPiX logo",
+      logoAlt: "NeXuS logo",
     },
     marquee: {
-      first: ["MEHPIX", "SOFTWARE", "INNOVATION", "BUILDING", "PYAI", "QUIZ", "2026"],
+      first: ["NEXUS", "SOFTWARE", "INNOVATION", "BUILDING", "PYAI", "QUIZ", "2026"],
       second: ["PYTHON", "C++", "ARDUINO", "AI", "HARDWARE", "PRIVACY", "DESIGN", "TÜRKİYE"],
     },
     projects: {
@@ -126,7 +126,7 @@ export const en: Dictionary = {
       eyebrow: "Why us?",
       title: "Our Values",
       subtitle:
-        "Hi, we are MehPiX. Since 24 May 2026 we have been writing code for software that could change the world. We work by these four principles.",
+        "Hi, we are NeXuS. Since 24 May 2026 we have been writing code for software that could change the world. We work by these four principles.",
       items: [
         {
           title: "Privacy",
@@ -181,6 +181,12 @@ export const en: Dictionary = {
         },
         {
           date: "November 2026",
+          title: "New name: NeXuS",
+          body: "We changed our name from MehPiX to NeXuS, and we carry on with our new logo.",
+          status: "done",
+        },
+        {
+          date: "November 2026",
           title: "New website",
           body: "Our new multi-page website, in two languages with light and dark themes.",
           status: "progress",
@@ -229,8 +235,8 @@ export const en: Dictionary = {
         title: "General",
         items: [
           {
-            q: "What is MehPiX?",
-            a: "MehPiX is a software studio founded on 24 May 2026. We aim to build software that could change the world, from desktop apps to Arduino projects.",
+            q: "What is NeXuS?",
+            a: "NeXuS (formerly MehPiX) is a software studio founded on 24 May 2026. We aim to build software that could change the world, from desktop apps to Arduino projects.",
           },
           {
             q: "What do you work on?",
@@ -299,8 +305,8 @@ export const en: Dictionary = {
   pages: {
     projects: {
       meta: {
-        title: "Projects — MehPiX",
-        description: "MehPiX projects: PyAI, a chatbot for Windows, and Quiz, an arithmetic quiz game running on Arduino.",
+        title: "Projects — NeXuS",
+        description: "NeXuS projects: PyAI, a chatbot for Windows, and Quiz, an arithmetic quiz game running on Arduino.",
       },
       eyebrow: "Portfolio",
       title: "Our Projects",
@@ -334,11 +340,11 @@ export const en: Dictionary = {
     },
     pyai: {
       meta: {
-        title: "PyAI — MehPiX",
+        title: "PyAI — NeXuS",
         description: "PyAI: a Windows chatbot that opens from a single file and keeps your chats on your own computer.",
       },
       intro:
-        "PyAI is MehPiX's first project. This chatbot needs no installation: open it from a single file and start talking. Your chats and what PyAI learns are stored only on your own computer, in a folder next to the program.",
+        "PyAI is NeXuS's first project. This chatbot needs no installation: open it from a single file and start talking. Your chats and what PyAI learns are stored only on your own computer, in a folder next to the program.",
       features: [
         { title: "Single file", body: "No installation: just run PyAI.exe." },
         { title: "Stays on your computer", body: "Chats are stored in a folder next to the program, on your own computer." },
@@ -355,7 +361,7 @@ export const en: Dictionary = {
     },
     quiz: {
       meta: {
-        title: "Quiz (Arduino) — MehPiX",
+        title: "Quiz (Arduino) — NeXuS",
         description: "Quiz: an arithmetic quiz game on Arduino Uno with an LCD screen, buttons and sound. Parts list and wiring table.",
       },
       intro:
@@ -461,18 +467,18 @@ export const en: Dictionary = {
     },
     about: {
       meta: {
-        title: "About — MehPiX",
-        description: "Who is MehPiX and why do we code? Our story, our values and our roadmap.",
+        title: "About — NeXuS",
+        description: "Who is NeXuS and why do we code? Our story, our values and our roadmap.",
       },
       eyebrow: "About us",
       title: "Who we are and why we code",
-      subtitle: "Hi, we are MehPiX. Our goal is to build software that could change the world.",
+      subtitle: "Hi, we are NeXuS. Our goal is to build software that could change the world.",
       valuesSubtitle: "We work by these four principles.",
       story: {
         eyebrow: "Our story",
         title: "We started small, with big goals",
         paragraphs: [
-          "MehPiX was founded on 24 May 2026. Since then we have been writing code for one goal: building useful software that could change the world.",
+          "NeXuS was founded on 24 May 2026. Since then we have been writing code for one goal: building useful software that could change the world.",
           "Our first project was PyAI, a chatbot that needs no installation and keeps your chats on your own computer. Then we brought software and hardware together and built Quiz, an arithmetic quiz game on Arduino with an LCD screen.",
           "With every project we learn something new, and we share what we learn.",
           "Sharing matters to us: Quiz is open source, and its code is publicly available on GitHub under the MIT license. PyAI is free to download. You can follow all of our projects on our GitHub account (github.com/mehpix).",
@@ -486,8 +492,8 @@ export const en: Dictionary = {
     },
     contact: {
       meta: {
-        title: "Contact — MehPiX",
-        description: "Write to MehPiX about project ideas, partnership offers and questions.",
+        title: "Contact — NeXuS",
+        description: "Write to NeXuS about project ideas, partnership offers and questions.",
       },
       eyebrow: "Let's get started",
       title: "Contact",
@@ -504,7 +510,7 @@ export const en: Dictionary = {
         error: "The message could not be sent. Please try again or email us directly.",
         noteService: "The form delivers your message to our email address through the Web3Forms service. Your details are used only to reply to you.",
         noteMail: "When you press Send, your email app opens with your message ready to go.",
-        mailSubject: "Message from the MehPiX website",
+        mailSubject: "Message from the NeXuS website",
       },
       info: {
         email: "Email",
@@ -515,12 +521,12 @@ export const en: Dictionary = {
     },
     faq: {
       meta: {
-        title: "Frequently Asked Questions — MehPiX",
-        description: "Frequently asked questions about MehPiX, PyAI, Quiz, downloads and contact.",
+        title: "Frequently Asked Questions — NeXuS",
+        description: "Frequently asked questions about NeXuS, PyAI, Quiz, downloads and contact.",
       },
       eyebrow: "Good to know",
       title: "Frequently asked questions",
-      subtitle: "What people often ask about MehPiX and our projects.",
+      subtitle: "What people often ask about NeXuS and our projects.",
       ask: {
         title: "Can't find your answer here?",
         body: "Write to us and we will get back to you.",
@@ -532,7 +538,7 @@ export const en: Dictionary = {
     pyai: {
       title: "PyAI",
       tag: "Chatbot",
-      body: "MehPiX's first project. A chatbot that runs from a single file; your chats and what it learns stay only on your computer.",
+      body: "NeXuS's first project. A chatbot that runs from a single file; your chats and what it learns stay only on your computer.",
     },
     quiz: {
       title: "Quiz",
@@ -542,11 +548,11 @@ export const en: Dictionary = {
   },
   design: {
     meta: {
-      title: "Design System — MehPiX",
-      description: "Colors, typefaces and components used across the MehPiX website.",
+      title: "Design System — NeXuS",
+      description: "Colors, typefaces and components used across the NeXuS website.",
     },
     eyebrow: "Design System",
-    title: "The MehPiX design language",
+    title: "The NeXuS design language",
     subtitle:
       "Colors, typefaces and components used on every page of the site. Use the button at the top right to switch between light and dark themes.",
     note: "This page is for development and is not indexed by search engines.",

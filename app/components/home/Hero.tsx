@@ -48,7 +48,7 @@ export function Hero() {
         <div className="relative">
           <div aria-hidden className="absolute -inset-6 rounded-[2rem] bg-glow/15 blur-3xl" />
           <img
-            src="/images/mpx-logo.webp"
+            src="/images/nexus-logo.webp"
             alt={h.logoAlt}
             width={1024}
             height={1024}

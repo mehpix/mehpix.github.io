@@ -76,7 +76,7 @@ export default function Design() {
             <Card>
               <Label>{d.type.display}</Label>
               <p className="mt-4 font-display text-4xl font-bold text-fg">{d.type.sample}</p>
-              <p className="mt-2 font-display text-2xl font-medium text-accent neon-text">MehPiX</p>
+              <p className="mt-2 font-display text-2xl font-medium text-accent neon-text">NeXuS</p>
             </Card>
             <Card>
               <Label>{d.type.body}</Label>
@@ -88,7 +88,7 @@ export default function Design() {
               <p className="mt-4 font-mono text-sm tracking-[0.25em] text-accent uppercase">
                 Yazılım · İnovasyon · 2026
               </p>
-              <p className="mt-2 font-mono text-sm text-muted">const future = await mehpix.build();</p>
+              <p className="mt-2 font-mono text-sm text-muted">const future = await nexus.build();</p>
             </Card>
           </div>
         </section>

@@ -16,7 +16,7 @@ export function absoluteUrl(path: string): string {
  * "?v=" eki: bu uygulamalar görseli uzun süre önbellekte tutar; görsel
  * değiştiğinde sayıyı artırın ki yenisini indirsinler.
  */
-const OG_IMAGE = { url: `${SITE_URL}/og-image.jpg?v=2`, width: "1200", height: "630" };
+const OG_IMAGE = { url: `${SITE_URL}/og-image.jpg?v=3`, width: "1200", height: "630" };
 
 /**
  * Bir sayfanın <head> bilgilerini üretir: sekme başlığı, açıklama, asıl adres
@@ -45,7 +45,7 @@ export function pageMeta({
     { tagName: "link", rel: "alternate", hrefLang: "tr", href: absoluteUrl(PAGES[page].tr) },
     { tagName: "link", rel: "alternate", hrefLang: "en", href: absoluteUrl(PAGES[page].en) },
     { tagName: "link", rel: "alternate", hrefLang: "x-default", href: absoluteUrl(PAGES[page].tr) },
-    { property: "og:site_name", content: "MehPiX" },
+    { property: "og:site_name", content: "NeXuS" },
     { property: "og:type", content: "website" },
     { property: "og:url", content: url },
     { property: "og:title", content: title },
@@ -55,7 +55,7 @@ export function pageMeta({
     { property: "og:image", content: OG_IMAGE.url },
     { property: "og:image:width", content: OG_IMAGE.width },
     { property: "og:image:height", content: OG_IMAGE.height },
-    { property: "og:image:alt", content: "MehPiX" },
+    { property: "og:image:alt", content: "NeXuS" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: title },
     { name: "twitter:description", content: description },

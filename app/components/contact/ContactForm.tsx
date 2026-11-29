@@ -47,7 +47,7 @@ export function ContactForm() {
         body: JSON.stringify({
           access_key: ACCESS_KEY,
           subject: `${f.mailSubject}${subject ? `: ${subject}` : ""}`,
-          from_name: "MehPiX",
+          from_name: "NeXuS",
           name,
           email,
           message,

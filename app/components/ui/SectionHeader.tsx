@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 
 /**
  * Bölüm başlığı: küçük üst etiket ("Portföyümüz / 01"), büyük başlık ve alt metin.
- * MicroCore düzenindeki numaralı bölüm yapısının MehPiX karşılığı.
+ * MicroCore düzenindeki numaralı bölüm yapısının NeXuS karşılığı.
  */
 export function SectionHeader({
   eyebrow,
